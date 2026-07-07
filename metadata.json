@@ -1,0 +1,6 @@
+{
+  "name": "MAVFIT",
+  "description": "A beautifully polished single-screen application welcoming you with custom greeting animations and Material Design 3 elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
